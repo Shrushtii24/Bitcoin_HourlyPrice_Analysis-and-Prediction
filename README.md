@@ -1,6 +1,6 @@
 # Bitcoin_HourlyPrice_Analysis-and-Prediction
 
-This project analyzes hourly Bitcoin market data and implements two machine learning models — **Linear Regression** and **LSTM (Long Short-Term Memory)** — for price prediction.
+This project analyzes hourly Bitcoin market data and implements two machine learning models — **Linear Regression** and **LSTM (Long Short-Term Memory)** 
 
 ---
 
@@ -67,3 +67,4 @@ This project includes the following main stages:
 Install the following dependencies:
 ```bash
 pip install pandas numpy matplotlib scikit-learn tensorflow kagglehub
+
